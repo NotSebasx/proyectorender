@@ -1,0 +1,14 @@
+{
+  "name": "practica3ws-node",
+  "version": "1.0.0",
+  "description": "Proyecto Node.js con PostgreSQL",
+  "main": "db.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "express": "^5.1.0",
+    "pg": "^8.11.0"
+  }
+}
